@@ -95,3 +95,9 @@ Rincian tiap endpoint ada di docstring `routes/admin_api.py` dan `routes/mobile_
 dan contoh request ada di `API_Postman_Collection.json`.
 
 > ⚠️ `.env` dan `service-account.json` berisi rahasia. Keduanya sudah ada di `.gitignore`, jadi jangan dibagikan.
+
+## Dokumentasi Pengujian Notifikasi
+| Web Admin (Kirim Notifikasi) | Hasil Notifikasi Masuk |
+| :---: | :---: |
+| <img src="screenshots/1.jpeg" alt="Web Admin Kirim Notifikasi" width="360" /> | <img src="screenshots/2.jpeg" alt="Hasil Notifikasi Masuk" width="360" /> |
+| Pengiriman notifikasi dari dashboard web admin ke target pengguna / FCM. | Tampilan notifikasi yang berhasil diterima pada perangkat / aplikasi. |
